@@ -12,7 +12,6 @@ It is connected to the **HORUS1** ecosystem, starting with **HORUS1 Marketplace*
 ## Official Links
 
 - **HORUS Crypto:** https://horuscrypto.com
-- **HORUS1 Marketplace:** https://horus1.com
 - **BscScan:** https://bscscan.com/token/0xaa235398f544F624a663d2B76f801177eE4E678A
 - Official Telegram
 https://t.me/HorusHQ
