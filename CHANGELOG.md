@@ -36,8 +36,3 @@ Development will continue with additional marketplace features, platform enhance
 
 ---
 
-**Project:** Horus 1
-
-**Website:** https://horus1.com
-
-**Part of the HORUS Ecosystem**
